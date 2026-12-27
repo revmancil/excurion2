@@ -8,8 +8,19 @@ Three CSV files, one per SocialBee content category (4 posts each):
 | `free-cheat-sheet.csv` | Free Cheat Sheet | cheat sheet cover (Gumroad link) |
 | `handbook-promo.csv` | Handbook Promo | handbook cover (Gumroad link) |
 
-Columns: `Week`, `Day`, `Topic` (for your reference), `Text` (LinkedIn/Facebook post),
-`Short text (X/Threads)`, `Image URL`.
+Columns: `Week`, `Day`, `Topic` (for reference), then one version of each post per platform:
+
+| Column | What's different |
+|---|---|
+| `LinkedIn` | Full post with links and 3–5 hashtags |
+| `Facebook` | Same post with links, trimmed to 2 hashtags |
+| `Instagram` | Links replaced with "Link in bio", 10 hashtags at the end |
+| `X/Threads` | Short version |
+| `Image URL (LinkedIn/Facebook)` | Wide cover image hosted on Gumroad (blank for tips: attach the tip graphic) |
+| `Image file (Instagram, ...)` | Square image to upload from `instagram-images/` |
+
+`instagram-images/` holds six 1080x1080 images: four tip graphics, the handbook, and the cheat sheet.
+The tip graphics also work on LinkedIn and Facebook.
 
 ## Steps
 
@@ -22,12 +33,14 @@ Columns: `Week`, `Day`, `Topic` (for your reference), `Text` (LinkedIn/Facebook 
    - Monday 9:00 AM: Nonprofit Tips (Week 1's Monday post is the launch, so post that one manually or move it)
    - Wednesday 12:00 PM: Free Cheat Sheet
    - Friday 9:00 AM: Handbook Promo
-4. **Pick profiles:** LinkedIn and your Facebook page. For X/Threads, edit each post's variation to use
-   the short text.
+4. **Pick profiles:** LinkedIn, your Facebook page, and Instagram (a Business or Creator account is
+   needed to auto-publish). Use SocialBee's per-network post variations: paste the `LinkedIn`,
+   `Facebook`, and `Instagram` columns into the matching variation, and attach the Instagram image.
+   For X/Threads, use the short text.
 5. **Turn on recycling (evergreen)** for Nonprofit Tips and Free Cheat Sheet so they repeat after the
    first month. For Handbook Promo, turn it off while LAUNCH20 is the offer, or update the text when the
    launch discount ends.
 
-## Instagram
-Links aren't clickable in captions: put the handbook link in your bio and change links in the text to
-"link in bio."
+## Instagram bio link
+Captions say "Link in bio." Set your Instagram bio link to your Gumroad store,
+**https://techlabber4.gumroad.com**, which lists both the free cheat sheet and the handbook.
