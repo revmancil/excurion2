@@ -241,6 +241,9 @@
   .faq summary::after { content: ""; position: absolute; right: 6px; top: 50%; width: 12px; height: 12px; border-right: 2.5px solid var(--teal); border-bottom: 2.5px solid var(--teal); transform: translateY(-70%) rotate(45deg); transition: transform .2s ease; }
   .faq details[open] summary::after { transform: translateY(-30%) rotate(-135deg); }
   .faq details p { color: var(--muted); padding-right: 30px; }
+  .policy-answer { color: var(--muted); padding: 0 30px 8px 0; }
+  .policy-answer strong { color: var(--ink); }
+  .policy-answer p:empty { display: none; }
 
   /* Final CTA */
   .final { padding: 0 0 96px; }
@@ -513,7 +516,7 @@
         <details><summary>Does it work with QuickBooks, Xero, or Aplos?</summary><p>Yes. The ideas work with any accounting software, and the guide explains how classes and tags in common programs handle restricted funds.</p></details>
         <details><summary>Can I share it with my board or staff?</summary><p>You may print and use the templates and worksheets within your own organization. Please don't redistribute the full guide: one copy per organization.</p></details>
         <details><summary>Is this legal or tax advice?</summary><p>No. It's an educational resource that reflects rules as of late 2026. For decisions about your organization, consult a CPA or attorney.</p></details>
-        <details><summary>What's your refund policy?</summary><p><span data-gumroad-field="refund-policy">Because this is an instant digital download, please review the contents above before buying.</span> <span data-gumroad-field="refund-policy-fine-print"></span></p></details>
+        <details><summary>What's your refund policy?</summary><div class="policy-answer"><p><strong data-gumroad-field="refund-policy">All sales are final.</strong></p><div data-gumroad-field="refund-policy-fine-print">Because this is an instant digital download, please review the contents on this page before you buy.</div></div></details>
       </div>
     </div>
   </section>
