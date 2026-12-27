@@ -52,7 +52,7 @@ Posts are written for LinkedIn and Facebook. For X/Threads, use the **Short vers
 
 **Short version:** Board-designated reserves are NOT restricted funds. The board set the limit, so the board can lift it. Keep them in the "without donor restrictions" column. 💡
 
-### Friday · Free cheat sheet
+### Friday · Free cheat sheet (intro)
 
 > Free resource for nonprofit treasurers, EDs, and bookkeepers 📋
 >
