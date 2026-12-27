@@ -20,7 +20,7 @@ BRAND = {
     "title": "The Nonprofit Accounting Handbook",
     "subtitle": "A Plain-English Guide to Bookkeeping, Financial Statements, and Compliance for U.S. Nonprofits",
     "edition": "2026 Edition",
-    "publisher": "",          # e.g. "Your Name / yoursite.com"
+    "publisher": "Dr. Mancil Carroll",  # author name: cover, footer, copyright, PDF metadata
     "year": "2026",
 }
 
@@ -173,9 +173,12 @@ def draw_cover(c, doc):
         c.drawString(1.62 * inch, y, f)
         y -= 0.3 * inch
     if BRAND["publisher"]:
-        c.setFont("Body-Bold", 11)
+        c.setFont("Body", 14)
+        c.setFillColor(colors.HexColor("#A8C6E5"))
+        c.drawString(1.4 * inch, 1.3 * inch, "By")
+        c.setFont("Body-Bold", 17)
         c.setFillColor(colors.white)
-        c.drawString(1.4 * inch, 1.15 * inch, BRAND["publisher"])
+        c.drawString(1.4 * inch + c.stringWidth("By ", "Body", 14), 1.3 * inch, BRAND["publisher"])
     # sponsor strip
     c.setFillColor(colors.HexColor("#162A46"))
     c.rect(0, 0, W, 0.85 * inch, stroke=0, fill=1)
@@ -368,7 +371,7 @@ P("<b>Disclaimer.</b> This handbook provides general educational information abo
   "late 2026. Before acting, confirm current requirements with the IRS, your state charity "
   "regulator, and a qualified CPA or attorney.", "small")
 SP(10)
-P("<b>Disclosure.</b> The author owns MissionLedger (%s) and Frontline Bookkeeping Solutions (%s), which "
+P("<b>Disclosure.</b> The author, %s, owns" % BRAND["publisher"] + " MissionLedger (%s) and Frontline Bookkeeping Solutions (%s), which "
   "are mentioned in this handbook. The guidance in this book applies whatever software or "
   "bookkeeper you use." % (ML_LINK, FB_LINK), "small")
 

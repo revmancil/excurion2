@@ -10,6 +10,10 @@ Paste-ready text for Gumroad, Etsy, Payhip, Shopify, or your own site.
 - Nonprofit Accounting Made Simple: Bookkeeping, Financial Statements & IRS Compliance
 - Nonprofit Bookkeeping Guide + Templates | Form 990, Donor Receipts, Chart of Accounts (PDF)  ← Etsy-style, keyword-heavy
 
+## Author
+
+By **Dr. Mancil Carroll**, owner of Frontline Bookkeeping Solutions and creator of MissionLedger.
+
 ## One-line tagline
 
 Finally understand your nonprofit's books without an accounting degree.
@@ -26,7 +30,7 @@ A 42-page, plain-English guide to nonprofit accounting. Learn how to track donor
 
 If you've ever wondered why a $50,000 grant can't just go toward rent, what "net assets released from restrictions" means, or what actually goes on a Form 990, this guide is for you.
 
-*The Nonprofit Accounting Handbook* explains nonprofit finance in plain English for the people who keep small and mid-sized organizations running:
+*The Nonprofit Accounting Handbook*, by Dr. Mancil Carroll, explains nonprofit finance in plain English for the people who keep small and mid-sized organizations running:
 
 - Executive directors who also handle the finances
 - Board treasurers and finance committee members
@@ -63,6 +67,7 @@ No accounting degree required. Every technical term is explained when it first a
 
 ### Details
 
+- **Author:** Dr. Mancil Carroll
 - **Format:** PDF, 42 pages, US Letter size
 - **Delivery:** Instant download
 - **Works on:** Any computer, tablet, or phone. Print-friendly.
