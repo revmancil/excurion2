@@ -63,7 +63,7 @@ for block in re.split(r'\n(?=## |### )', md):
     })
 fields = list(next(iter(rows.values()))[0].keys())
 for k, f in FILES.items():
-    with open('socialbee/' + f, 'w', newline='', encoding='utf-8') as fh:
+    with open('socialbee/' + f, 'w', newline='', encoding='utf-8-sig') as fh:  # BOM so Excel reads it as UTF-8
         w = csv.DictWriter(fh, fieldnames=fields, quoting=csv.QUOTE_ALL)
         w.writeheader(); w.writerows(rows[k])
     print(f, len(rows[k]))
