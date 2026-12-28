@@ -2,7 +2,9 @@
 
 Columns match SocialBee's sample exactly: `text, link, imageUrls, gifUrls, videoUrls, postAtSpecificTime`.
 Each file holds one platform's version of the posts for one category. Images are public links hosted
-on Gumroad. `postAtSpecificTime` is blank, so posts go out in your category's time slots, in file order.
+on Gumroad. `postAtSpecificTime` holds a specific date and time for every post (Central time, stored in UTC as
+SocialBee requires): Tuesdays tips, Wednesdays free cheat sheets, Thursdays handbook promos, Jan 5 to Jan 28,
+2027. See `posting-schedule.md` for every date and time in Central time.
 
 | File | SocialBee category | Profile to select | Posts |
 |---|---|---|---|
