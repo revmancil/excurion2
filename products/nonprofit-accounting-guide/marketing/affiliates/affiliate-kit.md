@@ -76,7 +76,7 @@ Send this to approved affiliates so they can promote in minutes. They replace `[
 ### Images
 
 Affiliates can use:
-- Wide banner: https://public-files.gumroad.com/4agx17ak89fyjchm91fkwwmk8wfn
+- Wide banner: https://public-files.gumroad.com/iawyhzejeoc9j5dawmzh6dnvnzr9
 - Square image: `socialbee/instagram-images/handbook-square.png` (send as an attachment)
 
 ### Key facts

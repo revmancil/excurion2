@@ -4,7 +4,7 @@ Source: ../social-posts-month-1.md. Run from the marketing/ folder: python3 soci
 """
 import re, csv
 md = open('social-posts-month-1.md', encoding='utf-8').read()
-WIDE = {'Handbook': 'https://public-files.gumroad.com/4agx17ak89fyjchm91fkwwmk8wfn',
+WIDE = {'Handbook': 'https://public-files.gumroad.com/iawyhzejeoc9j5dawmzh6dnvnzr9',
         'Free cheat sheet': 'https://public-files.gumroad.com/gdgqkxkjki9x34awo0dfqcyvv5dd'}
 TIP_IMG = ['tip-1-board-reserves.png', 'tip-2-releasing-restrictions.png',
            'tip-3-donor-receipts.png', 'tip-4-fraud-prevention.png']
